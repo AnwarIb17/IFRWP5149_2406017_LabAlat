@@ -1,0 +1,30 @@
+<mxfile host="65bd71144e">
+    <diagram id="64KnLVltXhskiP63Kclk" name="Page-1">
+        <mxGraphModel dx="1821" dy="1336" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="XTa0odrA5BRRjaBnf51n-2" parent="1" style="shape=folder;fontStyle=1;tabWidth=110;tabHeight=30;tabPosition=left;html=1;boundedLbl=1;labelInHeader=1;container=1;collapsible=0;whiteSpace=wrap;" value="LabAlat" vertex="1">
+                    <mxGeometry height="1030" width="800" x="40" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="XTa0odrA5BRRjaBnf51n-3" parent="XTa0odrA5BRRjaBnf51n-2" style="html=1;strokeColor=none;resizeWidth=1;resizeHeight=1;fillColor=none;part=1;connectable=0;allowArrows=0;deletable=0;whiteSpace=wrap;" value="" vertex="1">
+                    <mxGeometry height="990" relative="1" width="800" as="geometry">
+                        <mxPoint y="30" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="XTa0odrA5BRRjaBnf51n-11" parent="XTa0odrA5BRRjaBnf51n-2" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="peralatan" vertex="1">
+                    <mxGeometry height="180" width="240" x="25" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="XTa0odrA5BRRjaBnf51n-12" parent="XTa0odrA5BRRjaBnf51n-11" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- keterseidaan : boolean&lt;div&gt;- kondisi : kondisiPeralatan&lt;/div&gt;&lt;div&gt;- keadaan : boolean&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="240" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="XTa0odrA5BRRjaBnf51n-13" parent="XTa0odrA5BRRjaBnf51n-11" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+                    <mxGeometry height="8" width="240" y="86" as="geometry"/>
+                </mxCell>
+                <mxCell id="XTa0odrA5BRRjaBnf51n-14" parent="XTa0odrA5BRRjaBnf51n-11" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ Tambah() : void&lt;div&gt;+ ubah() : void&lt;/div&gt;&lt;div&gt;+ hapus() : void&lt;/div&gt;&lt;div&gt;+periksaKetersediaan(0 : boolean&lt;/div&gt;&lt;div&gt;+periksaKondisi() : KondisiPeralatan&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="86" width="240" y="94" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

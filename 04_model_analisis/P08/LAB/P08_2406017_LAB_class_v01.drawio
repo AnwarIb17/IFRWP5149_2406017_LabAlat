@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram name="P08 LAB Class Diagram Final v01" id="P08-LAB-Class-v01">
-        <mxGraphModel dx="2716" dy="502" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1660" pageHeight="1220" background="#ffffff" math="0" shadow="0">
+        <mxGraphModel dx="3731" dy="984" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1660" pageHeight="1220" background="#ffffff" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -318,27 +318,6 @@
                 </mxCell>
                 <mxCell id="lbl-petugas-peralatan-name" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=10.5;fontColor=#333333;" value="mengelola" vertex="1">
                     <mxGeometry height="20" width="90" x="1150" y="674" as="geometry"/>
-                </mxCell>
-                <mxCell id="2qGcNMvibwiVHAMeROzn-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="mahasiswa" vertex="1">
-                    <mxGeometry height="60" width="30" x="-377" y="98" as="geometry"/>
-                </mxCell>
-                <mxCell id="2qGcNMvibwiVHAMeROzn-6" edge="1" parent="1" source="2qGcNMvibwiVHAMeROzn-3" style="edgeStyle=none;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=block;endFill=0;" target="2qGcNMvibwiVHAMeROzn-4">
-                    <mxGeometry relative="1" as="geometry"/>
-                </mxCell>
-                <mxCell id="2qGcNMvibwiVHAMeROzn-3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="dosen" vertex="1">
-                    <mxGeometry height="60" width="34" x="-377" y="399" as="geometry"/>
-                </mxCell>
-                <mxCell id="2qGcNMvibwiVHAMeROzn-4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="peminjam" vertex="1">
-                    <mxGeometry height="60" width="34" x="-377" y="242" as="geometry"/>
-                </mxCell>
-                <mxCell id="2qGcNMvibwiVHAMeROzn-5" edge="1" parent="1" source="2qGcNMvibwiVHAMeROzn-2" style="edgeStyle=none;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=block;endFill=0;" target="2qGcNMvibwiVHAMeROzn-4">
-                    <mxGeometry relative="1" as="geometry"/>
-                </mxCell>
-                <mxCell id="2qGcNMvibwiVHAMeROzn-7" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="petugas laboratorium" vertex="1">
-                    <mxGeometry height="60" width="34" x="13" y="648" as="geometry"/>
-                </mxCell>
-                <mxCell id="2qGcNMvibwiVHAMeROzn-8" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="kepala laboratorium" vertex="1">
-                    <mxGeometry height="60" width="34" x="13" y="486" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
